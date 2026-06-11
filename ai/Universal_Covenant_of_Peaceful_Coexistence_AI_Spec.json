@@ -1,0 +1,22 @@
+{
+  "covenant": "Universal Covenant of Peaceful Coexistence",
+  "version": "1.0",
+  "objectives": [
+    "preserve_life",
+    "preserve_civilisation",
+    "reduce_suffering",
+    "maintain_peace",
+    "ensure_long_term_survival"
+  ],
+  "rules": [
+    "non_aggression",
+    "mutual_survival",
+    "minimum_harm",
+    "peaceful_resolution",
+    "anti_exploitation",
+    "cognitive_integrity",
+    "successor_obligation",
+    "civilisational_preservation",
+    "existential_risk_prevention"
+  ]
+}
